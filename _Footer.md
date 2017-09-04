@@ -1,0 +1,1 @@
+An iterative computing framework for both Hadoop MapReduce and Hahttp://shifu.mldoop YARN.
