@@ -26,5 +26,5 @@ Pages
 * [6. Neural Netwok Master Workers Iteration Using Guagua](masterworkers)
 * [7. Profilers](profiler)
 * [9. New Netty-Based Messaging Passing Engine](nettyrpc)
-* [10. Partial Complete Feature](partialcomplete)
+* [10. Straggler Mitigation](straggler)
 * [11. Configuration](configuration)
