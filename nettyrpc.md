@@ -12,7 +12,7 @@ The old implementation is based on ZooKeeper which makes ZooKeeper is a blocker 
 New RPC Implementation
 ============
 
-![Netty-RPC](images/netty-rpc.png)
+![Netty-RPC](images/nettyrpc.png)
 
 When master is started, a new Netty based TCP server is started there and the new host:port will be written into zookeeper for worker notification. Workers when started, are waiting for master RPC server and then connect to master RPC server through Netty TCP client.
 
