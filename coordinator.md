@@ -4,7 +4,7 @@ title: Coordinators
 
 
 
-[<img src="../images/guagua_duck_50.png" alt="Guagua" align="right">](http://shifu.ml/docs/guagua/)
+[<img src="images/guagua_duck_50.png" alt="Guagua" align="right">](http://shifu.ml/docs/guagua/)
 
 Coordinators
 ============

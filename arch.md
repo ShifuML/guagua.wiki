@@ -4,13 +4,13 @@ title: Architecture and Components
 
 
 
-[<img src="../images/guagua_duck_50.png" alt="Guagua" align="right">](http://shifu.ml/docs/guagua/)
+[<img src="images/guagua_duck_50.png" alt="Guagua" align="right">](http://shifu.ml/docs/guagua/)
 
 Architecture and Components
 ===========================
 
 
-![guagua-architecture](../images/guagua-arch.png)
+![guagua-architecture](images/guagua-arch.png)
 
 Overview
 ---------
